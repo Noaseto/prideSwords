@@ -1,7 +1,7 @@
 {
-  "id": "com.example.my_mod",
-  "name": "My Mod",
-  "version": "@PROJECT_VERSION@",
-  "author": "You",
-  "description": "An example Dusklight mod"
+  "id": "io.github.noaseto.pride_swords",
+  "name": "[Bêta] Pride Swords",
+  "version": "0.0.2",
+  "author": "Noaseto",
+  "description": "Various reskin of the master sword with pride flags colors"
 }
